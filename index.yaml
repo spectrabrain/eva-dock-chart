@@ -2,8 +2,18 @@ apiVersion: v1
 entries:
   eva-dock:
   - apiVersion: v2
+    appVersion: 3.4.1
+    created: "2026-12-09T05:31:29.204134442Z"
+    description: Helm chart for the EVA-Dock web application (frontend and backend)
+    digest: 59ccde5d5ec8ab77555c43febff61789a0cfd2f56742ddbaa696ae7861cbe51b
+    name: eva-dock
+    type: application
+    urls:
+    - https://raw.githubusercontent.com/spectrabrain/eva-dock-chart/main/eva-dock-3.4.1.tgz
+    version: 3.4.1
+  - apiVersion: v2
     appVersion: 3.4.0
-    created: "2026-12-03T11:33:12.041293413+09:00"
+    created: "2026-12-09T05:31:29.202296079Z"
     description: Helm chart for the EVA-Dock web application (frontend and backend)
     digest: ce6ee75ffc7197dcb71cab6d8b5c595fb513e278b197595ad729f8b14c50e76c
     name: eva-dock
@@ -13,7 +23,7 @@ entries:
     version: 3.4.0
   - apiVersion: v2
     appVersion: 3.3.1
-    created: "2026-12-03T11:33:12.040430644+09:00"
+    created: "2026-12-09T05:31:29.201621105Z"
     description: Helm chart for the EVA-Dock web application (frontend and backend)
     digest: fcec0365bb07a2b906dc2b30adf5421de0ad2cba784b70542356e2eda4e99a4c
     name: eva-dock
@@ -23,7 +33,7 @@ entries:
     version: 3.3.2
   - apiVersion: v2
     appVersion: 3.3.1
-    created: "2026-12-03T11:33:12.03980843+09:00"
+    created: "2026-12-09T05:31:29.201094654Z"
     description: Helm chart for the EVA-Dock web application (frontend and backend)
     digest: fe917592fc4a72e228a4b18c3bed0ce23371e0b4af999250c3e56c95af39cb56
     name: eva-dock
@@ -31,4 +41,4 @@ entries:
     urls:
     - https://raw.githubusercontent.com/spectrabrain/eva-dock-chart/main/eva-dock-3.3.1.tgz
     version: 3.3.1
-generated: "2026-12-03T11:33:12.039041643+09:00"
+generated: "2026-12-09T05:31:29.200525319Z"
